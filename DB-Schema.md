@@ -66,8 +66,6 @@ filename | STRING
 
 # categories_tb
 
-Belongs to one product
-
 Name | Type
 ---|---
 id | INT
@@ -76,7 +74,7 @@ name | STRING
 
 # subcategories_tb
 
-Belongs to one category, product
+Belongs to one category
 
 Name | Type
 ---|---

@@ -28,7 +28,7 @@ filename | STRING
 
 Has many product_images, product_videos
 
-Has one category, subcategory
+Belongs to one category and one subcategory
 
 Name | Type
 ---|---

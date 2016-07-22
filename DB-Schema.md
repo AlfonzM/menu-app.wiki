@@ -26,11 +26,11 @@ wait_interval | INT
 
 Belongs to one setting
 
-Name | Type
----|---
-id | INT
-setting_id | INT
-filename | STRING
+Name | Type | FK Reference
+---|---|---
+id | INT | 
+setting_id | INT | settings_tb id
+filename | STRING | 
 	
 
 # products_tb
@@ -39,38 +39,38 @@ Has many product_images, product_videos
 
 Belongs to one category and one subcategory
 
-Name | Type
----|---
-id | INT
-category_id | INT
-subcategory_id | INT | foreign key: categories_tb
-name | STRING
-description | TEXT
-pepper_description | TEXT
-featured | BOOLEAN
-ranking | INT
+Name | Type | FK Reference
+---|---|---
+id | INT | 
+category_id | INT | categories_tb id
+subcategory_id | INT | subcategories_tb id
+name | STRING | 
+description | TEXT | 
+pepper_description | TEXT | 
+featured | BOOLEAN | 
+ranking | INT | 
 	
 
 #product_images_tb
 
 Belongs to one product
 
-Name | Type
----|---
-id | INT
-product_id | INT
-filename | STRING
+Name | Type | FK Reference
+---|---|---
+id | INT | 
+product_id | INT | products_tb id
+filename | STRING | 
 	
 
 #product_videos_tb
 
 Belongs to one product
 
-Name | Type
----|---
-id | INT
-product_id | INT
-filename | STRING
+Name | Type | FK Reference
+---|---|---
+id | INT | 
+product_id | INT | products_tb id
+filename | STRING | 
 
 
 # categories_tb
@@ -85,8 +85,8 @@ name | STRING
 
 Belongs to one category
 
-Name | Type
----|---
-id | INT
-category_id | INT
-name | STRING
+Name | Type | FK Reference
+---|---|---
+id | INT | 
+category_id | INT | categories_tb id
+name | STRING | 

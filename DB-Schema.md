@@ -75,6 +75,8 @@ filename | STRING |
 
 # categories_tb
 
+Has many subcategories
+
 Name | Type
 ---|---
 id | INT

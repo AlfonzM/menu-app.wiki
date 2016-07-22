@@ -21,7 +21,6 @@ greeting | STRING
 wait_mode | BOOLEAN
 wait_interval | INT
 
-[Back to top](#entities)
 
 # setting_images_tb
 
@@ -33,7 +32,6 @@ id | INT
 setting_id | INT
 filename | STRING
 	
-[Back to top](#entities)
 
 # products_tb
 
@@ -52,7 +50,6 @@ pepper_description | TEXT
 featured | BOOLEAN
 ranking | INT
 	
-[Back to top](#entities)
 
 #product_images_tb
 
@@ -64,7 +61,6 @@ id | INT
 product_id | INT
 filename | STRING
 	
-[Back to top](#entities)
 
 #product_videos_tb
 
@@ -76,7 +72,6 @@ id | INT
 product_id | INT
 filename | STRING
 
-[Back to top](#entities)
 
 # categories_tb
 
@@ -85,7 +80,6 @@ Name | Type
 id | INT
 name | STRING
 	
-[Back to top](#entities)
 
 # subcategories_tb
 
@@ -96,5 +90,3 @@ Name | Type
 id | INT
 category_id | INT
 name | STRING
-
-[Back to top](#entities)

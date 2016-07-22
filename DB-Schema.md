@@ -20,6 +20,7 @@ Belgons to one setting
 Name | Type
 ---|---
 id | INT
+setting_id | INT
 filename | STRING
 	
 

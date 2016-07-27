@@ -1,7 +1,7 @@
 # Contents
 - [Products](#products)
 - [Categories](#categories)
-- [Subcategories](#product-subcategories)
+- [Subcategories](#category-subcategories)
 
 ## Products
 
@@ -212,7 +212,7 @@ __Sample response:__
 ]
 ```
 
-## Product Subcategories
+## Category Subcategories
 
 ### GET /categories/{id}/subcategories
 

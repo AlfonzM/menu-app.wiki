@@ -144,56 +144,42 @@ Retrieve Product object by ID
 
 ```json
 {
-  "id": 2,
+  "id": 5,
   "category_id": 1,
-  "subcategory_id": 1,
+  "subcategory_id": 3,
   "name": {
-    "en": "Bacon and egg",
-    "jp": "ベーコンと卵"
+    "en": "Brownie a-la Mode",
+    "jp": "・ラ・モードをブラウニー",
+    "cn": "布朗尼一拉模式"
   },
   "description": {
-    "en": "Bacon and egg meal",
-    "jp": "ベーコンと卵の食事",
-    "cn": "培根和鸡蛋饭"
+    "en": "Homemade fudgy brownies with caramel sauce and vanilla ice cream",
+    "jp": "キャラメルソースとバニラアイスクリームと自家製ファッジブラウニー",
+    "cn": "自制软糖巧克力蛋糕与焦糖酱和香草冰淇淋"
   },
   "pepper_description": {
-    "en": "With free unlimited coffee yey",
-    "jp": "無制限の無料のコーヒーYEYと",
-    "cn": "随着自由无限的咖啡"
+    "en": "Homemade fudgy brownies with caramel sauce and vanilla ice cream",
+    "jp": "キャラメルソースとバニラアイスクリームと自家製ファッジブラウニー",
+    "cn": "自制软糖巧克力蛋糕与焦糖酱和香草冰淇淋"
   },
   "featured": 0,
+  "discount": 0,
   "ranking": 0,
   "category": {
     "id": 1,
     "name": {
       "en": "Food",
-      "jp": "Jap Food"
+      "jp": "フード",
+      "cn": "餐饮"
     }
   },
   "subcategory": {
-    "id": 1,
+    "id": 3,
     "category_id": 1,
-    "name": "Breakfast"
+    "name": "Dessert"
   },
-  "images": [
-    {
-      "id": 4,
-      "product_id": 2,
-      "filename": "baconandeggs1.jpg"
-    },
-    {
-      "id": 5,
-      "product_id": 2,
-      "filename": "baconandeggs2.jpg"
-    }
-  ],
-  "videos": [
-    {
-      "id": 1,
-      "product_id": 2,
-      "filename": "baconeggvideo.mp4"
-    }
-  ]
+  "images": [],
+  "videos": []
 }
 ```
 
@@ -209,50 +195,24 @@ __Sample response:__
 [
   {
     "id": 1,
-    "name": "Food",
-    "subcategories": [
-      {
-        "id": 1,
-        "category_id": 1,
-        "name": "Breakfast"
-      },
-      {
-        "id": 2,
-        "category_id": 1,
-        "name": "Lunch"
-      },
-      {
-        "id": 3,
-        "category_id": 1,
-        "name": "Dessert"
-      }
-    ]
+    "name": {
+      "en": "Food",
+      "jp": "フード",
+      "cn": "餐饮"
+    }
   },
   {
     "id": 2,
-    "name": "Books",
-    "subcategories": [
-      {
-        "id": 4,
-        "category_id": 2,
-        "name": "Fiction"
-      },
-      {
-        "id": 5,
-        "category_id": 2,
-        "name": "Non-Fiction"
-      },
-      {
-        "id": 6,
-        "category_id": 2,
-        "name": "Sci-fi"
-      }
-    ]
+    "name": {
+      "en": "Books",
+      "jp": "図書",
+      "cn": "图书"
+    }
   }
 ]
 ```
 
-## Subcategories
+## Product Subcategories
 
 ### GET /categories/{id}/subcategories
 
@@ -265,17 +225,29 @@ __Sample response:__
   {
     "id": 1,
     "category_id": 1,
-    "name": "Breakfast"
+    "name": {
+      "en": "Breakfast",
+      "jp": "朝ごはん",
+      "cn": "早餐"
+    }
   },
   {
     "id": 2,
     "category_id": 1,
-    "name": "Lunch"
+    "name": {
+      "en": "Lunch",
+      "jp": "ランチ",
+      "cn": "午餐"
+    }
   },
   {
     "id": 3,
     "category_id": 1,
-    "name": "Dessert"
+    "name": {
+      "en": "Dessert",
+      "jp": "ディナー",
+      "cn": "晚餐"
+    }
   }
 ]
 ```

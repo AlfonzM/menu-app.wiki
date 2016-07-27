@@ -1,7 +1,7 @@
 # Contents
 - [Products](#products)
 - [Categories](#categories)
-- [Subcategories](#subcategories)
+- [Subcategories](#product-subcategories)
 
 ## Products
 

@@ -27,17 +27,83 @@ __Sample response:__
 ```json
 [
   {
-    "id": 2,
+    "id": 1,
     "category_id": 1,
-    "subcategory_id": 1,
-    "name": "Bacon and egg",
-    "description": "Bacon and egg meal",
-    "pepper_description": "With free unlimited coffee yey",
+    "subcategory_id": 3,
+    "name": {
+      "en": "Ice cream",
+      "jp": "アイスクリーム",
+      "ch": "冰淇淋"
+    },
+    "description": {
+      "en": "Vanilla",
+      "jp": "バニラ",
+      "cn": "香草"
+    },
+    "pepper_description": {
+      "en": "Buy our Vanilla flavored ice cream its the best yey",
+      "jp": "私たちのバニラ味のアイスクリームにその最高のを買います",
+      "cn": "购买我们的香草味冰淇淋的最佳"
+    },
     "featured": 0,
     "ranking": 0,
     "category": {
       "id": 1,
-      "name": "Food"
+      "name": {
+        "en": "Food",
+        "jp": "Jap Food"
+      }
+    },
+    "subcategory": {
+      "id": 3,
+      "category_id": 1,
+      "name": "Dessert"
+    },
+    "images": [
+      {
+        "id": 1,
+        "product_id": 1,
+        "filename": "icecream1.jpg"
+      },
+      {
+        "id": 2,
+        "product_id": 1,
+        "filename": "icecream2.jpg"
+      },
+      {
+        "id": 3,
+        "product_id": 1,
+        "filename": "icecream3.jpg"
+      }
+    ],
+    "videos": []
+  },
+  {
+    "id": 2,
+    "category_id": 1,
+    "subcategory_id": 1,
+    "name": {
+      "en": "Bacon and egg",
+      "jp": "ベーコンと卵"
+    },
+    "description": {
+      "en": "Bacon and egg meal",
+      "jp": "ベーコンと卵の食事",
+      "cn": "培根和鸡蛋饭"
+    },
+    "pepper_description": {
+      "en": "With free unlimited coffee yey",
+      "jp": "無制限の無料のコーヒーYEYと",
+      "cn": "随着自由无限的咖啡"
+    },
+    "featured": 0,
+    "ranking": 0,
+    "category": {
+      "id": 1,
+      "name": {
+        "en": "Food",
+        "jp": "Jap Food"
+      }
     },
     "subcategory": {
       "id": 1,
@@ -78,14 +144,28 @@ Retrieve Product object by ID
   "id": 2,
   "category_id": 1,
   "subcategory_id": 1,
-  "name": "Bacon and egg",
-  "description": "Bacon and egg meal",
-  "pepper_description": "With free unlimited coffee yey",
+  "name": {
+    "en": "Bacon and egg",
+    "jp": "ベーコンと卵"
+  },
+  "description": {
+    "en": "Bacon and egg meal",
+    "jp": "ベーコンと卵の食事",
+    "cn": "培根和鸡蛋饭"
+  },
+  "pepper_description": {
+    "en": "With free unlimited coffee yey",
+    "jp": "無制限の無料のコーヒーYEYと",
+    "cn": "随着自由无限的咖啡"
+  },
   "featured": 0,
   "ranking": 0,
   "category": {
     "id": 1,
-    "name": "Food"
+    "name": {
+      "en": "Food",
+      "jp": "Jap Food"
+    }
   },
   "subcategory": {
     "id": 1,
@@ -97,6 +177,11 @@ Retrieve Product object by ID
       "id": 4,
       "product_id": 2,
       "filename": "baconandeggs1.jpg"
+    },
+    {
+      "id": 5,
+      "product_id": 2,
+      "filename": "baconandeggs2.jpg"
     }
   ],
   "videos": [

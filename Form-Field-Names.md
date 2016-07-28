@@ -1,3 +1,5 @@
+__NOTE:__ All fields are required unless stated otherwise.
+
 ## Categories
 - name-[en,jp,cn]
 
@@ -6,3 +8,11 @@
 - category-id
 
 ## Products
+- name
+- greeting-[en,jp,cn]
+- default-language
+- languages
+- wait-mode
+- wait-interval
+- logo (optional)
+- images (optional)

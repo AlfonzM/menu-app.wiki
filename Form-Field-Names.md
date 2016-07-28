@@ -18,3 +18,11 @@ __NOTE:__ All fields are required unless stated otherwise.
 - images (optional)
 
 ## Products
+- category-id
+- subcategory-id
+- name-[en,jp,cn]
+- description-[en,jp,cn]
+- pepper-description-[en,jp,cn]
+- featured
+- discount
+- ranking

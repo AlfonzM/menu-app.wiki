@@ -7,7 +7,7 @@ __NOTE:__ All fields are required unless stated otherwise.
 - name-[en,jp,cn]
 - category-id
 
-## Products
+## Settings
 - name
 - greeting-[en,jp,cn]
 - default-language
@@ -16,3 +16,5 @@ __NOTE:__ All fields are required unless stated otherwise.
 - wait-interval
 - logo (optional)
 - images (optional)
+
+## Products

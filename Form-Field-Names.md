@@ -1,11 +1,8 @@
-__NOTE:__ All fields are required unless stated otherwise.
-
 ## Categories
 - name-[en,jp,cn]
 
 ## Subcategories
 - name-[en,jp,cn]
-- category-id
 
 ## Settings
 - name
@@ -14,8 +11,8 @@ __NOTE:__ All fields are required unless stated otherwise.
 - languages
 - wait-mode
 - wait-interval
-- logo (optional)
-- images (optional)
+- logo
+- images
 
 ## Products
 - category-id

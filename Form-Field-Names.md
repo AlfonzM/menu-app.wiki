@@ -26,8 +26,7 @@ language-cn | checkbox value=cn
 wait-mode | checkbox
 wait-interval | number
 logo | image file
-images | image files, multiple
-videos | video files, multiple
+images[] | image files, multiple
 
 ## Products
 Field name | Type
@@ -41,6 +40,10 @@ description-cn | text
 pepper-description-en | text
 pepper-description-jp | text
 pepper-description-cn | text
+category-id | number
+subcategory-id | number
+images[] | image files, multiple
+videos[] | video files, multiple
 featured | checkbox
 discount | number
 ranking | number

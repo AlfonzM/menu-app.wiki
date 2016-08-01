@@ -1,25 +1,46 @@
 ## Categories
-- name-[en,jp,cn]
+Field name | Type
+--- | ---
+name-en | text
+name-jp | text
+name-cn | text
 
 ## Subcategories
-- name-[en,jp,cn]
+Field name | Type
+--- | ---
+name-en | text
+name-jp | text
+name-cn | text
 
 ## Settings
-- name
-- greeting-[en,jp,cn]
-- default-language
-- languages
-- wait-mode
-- wait-interval
-- logo
-- images
+Field name | Type
+--- | ---
+name | text
+greeting-en | text
+greeting-jp | text
+greeting-cn | text
+default-language | radio
+language-en | checkbox
+language-jp | checkbox
+language-cn | checkbox
+wait-mode | checkbox
+wait-interval | number
+logo | image file
+images | image files, multiple
+videos | video files, multiple
 
 ## Products
-- category-id
-- subcategory-id
-- name-[en,jp,cn]
-- description-[en,jp,cn]
-- pepper-description-[en,jp,cn]
-- featured
-- discount
-- ranking
+Field name | Type
+--- | ---
+name-en | text
+name-jp | text
+name-cn | text
+description-en | text
+description-jp | text
+description-cn | text
+pepper-description-en | text
+pepper-description-jp | text
+pepper-description-cn | text
+featured | checkbox
+discount | number
+ranking | number

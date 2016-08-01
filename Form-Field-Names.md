@@ -19,10 +19,10 @@ name | text
 greeting-en | text
 greeting-jp | text
 greeting-cn | text
-default-language | radio
-language-en | checkbox
-language-jp | checkbox
-language-cn | checkbox
+default-language | radio (values: en, jp, cn)
+language-en | checkbox value=en
+language-jp | checkbox value=jp
+language-cn | checkbox value=cn
 wait-mode | checkbox
 wait-interval | number
 logo | image file

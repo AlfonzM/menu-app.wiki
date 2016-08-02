@@ -9,7 +9,7 @@
 
 1. For AJAX PUT requests, set the method to POST and add the ff line to the form:
 
-    ```
+    ```html
     <input name="_method" type="hidden" value="PUT">
     ```
 

@@ -1,7 +1,41 @@
 # Contents
+- [TL;DR](#tldr)
 - [Products](#products)
-- [Categories](#categories)
+- [Categories](#categories-1)
 - [Subcategories](#category-subcategories)
+
+## Note
+
+For AJAX PUT requests, set the method to POST and add the ff line to the form:
+
+```
+<input name="_method" type="hidden" value="PUT">
+```
+
+For POST and PUT requests, refer to the [Form Field Names](https://github.com/AlfonzM/menu-app/wiki/Form-Field-Names) documentation.
+
+## TL;DR
+
+### Categories
+- GET /categories
+- GET /categories/{cat_id}
+- POST /categories
+- PUT /categories/{cat_id}
+- DELETE /categories/{cat_id}
+
+### Subcategories
+- GET /categories/{cat_id}/subcategories
+- GET /categories/{cat_id}/subcategories/{subcat_id}
+- POST /categories/{cat_id}/subcategories
+- PUT /categories/{cat_id}/subcategories/{subcat_id}
+- DELETE /categories/{cat_id}/subcategories/{subcat_id}
+
+### Products
+- GET /products
+- GET /products/{prod_id}
+- POST /products
+- PUT /products/{prod_id}
+- DELETE /products/{prod_id}
 
 ## Products
 
@@ -187,7 +221,7 @@ Retrieve Product object by ID
 
 ### GET /categories
 
-Returns array of Category objects with subcategories
+Returns array of Category objects
 
 __Sample response:__
 
@@ -210,6 +244,52 @@ __Sample response:__
     }
   }
 ]
+```
+
+### GET /categories/{category_id}
+
+Returns array of Category objects with subcategories
+
+__Sample response:__
+
+```json
+{
+  "id": 1,
+  "name": {
+    "en": "Food",
+    "jp": "フード",
+    "cn": "餐饮"
+  },
+  "subcategories": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": {
+        "en": "Breakfast",
+        "jp": "朝ごはん",
+        "cn": "早餐"
+      }
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": {
+        "en": "Lunch",
+        "jp": "ランチ",
+        "cn": "午餐"
+      }
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": {
+        "en": "Dessert",
+        "jp": "ディナー",
+        "cn": "晚餐"
+      }
+    }
+  ]
+}
 ```
 
 ## Category Subcategories

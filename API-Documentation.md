@@ -1,20 +1,30 @@
 # Contents
 - [TL;DR](#tldr)
+- [Settings](#settings-1)
 - [Products](#products)
 - [Categories](#categories-1)
 - [Subcategories](#category-subcategories)
 
-## Note
+## Notes
 
-For AJAX PUT requests, set the method to POST and add the ff line to the form:
+1. For AJAX PUT requests, set the method to POST and add the ff line to the form:
 
-```
-<input name="_method" type="hidden" value="PUT">
-```
+    ```
+    <input name="_method" type="hidden" value="PUT">
+    ```
 
-For POST and PUT requests, refer to the [Form Field Names](https://github.com/AlfonzM/menu-app/wiki/Form-Field-Names) documentation.
+2. For POST and PUT requests, refer to the [Form Field Names](https://github.com/AlfonzM/menu-app/wiki/Form-Field-Names) documentation.
+
+3. All successful POST and PUT requests will return the newly created/edited object. i.e. POST /products will return a Product object
 
 ## TL;DR
+
+### Settings
+- GET /settings
+- GET /settings/{setting_id}
+- POST /settings
+- PUT /settings/{setting_id}
+- DELETE /settings/{setting_id}
 
 ### Categories
 - GET /categories
@@ -36,6 +46,90 @@ For POST and PUT requests, refer to the [Form Field Names](https://github.com/Al
 - POST /products
 - PUT /products/{prod_id}
 - DELETE /products/{prod_id}
+
+## Settings
+
+### GET /settings
+
+Returns array of Setting objects
+
+__Sample response:__
+
+```json
+[
+  {
+    "id": 1,
+    "logo": "awesome-logo.png",
+    "name": "Awesome",
+    "greeting": {
+      "en": "Hello, welcome to Awesome!",
+      "jp": "こんにちは、恐ろしいへようこそ！",
+      "cn": "您好，欢迎您真棒！"
+    },
+    "default_language": "en",
+    "languages": "en,jp,cn",
+    "wait_mode": 1,
+    "wait_interval": 60,
+    "images": [
+      {
+        "id": 1,
+        "setting_id": 1,
+        "filename": "awesome-slideshow-1.png"
+      },
+      {
+        "id": 2,
+        "setting_id": 1,
+        "filename": "awesome-slideshow-2.png"
+      },
+      {
+        "id": 3,
+        "setting_id": 1,
+        "filename": "awesome-slideshow-3.png"
+      }
+    ]
+  }
+]
+```
+
+### GET /settings/{id}
+
+Return Setting object by ID
+
+__Sample response:__
+
+```json
+{
+  "id": 1,
+  "logo": "awesome-logo.png",
+  "name": "Awesome",
+  "greeting": {
+    "en": "Hello, welcome to Awesome!",
+    "jp": "こんにちは、恐ろしいへようこそ！",
+    "cn": "您好，欢迎您真棒！"
+  },
+  "default_language": "en",
+  "languages": "en,jp,cn",
+  "wait_mode": 1,
+  "wait_interval": 60,
+  "images": [
+    {
+      "id": 1,
+      "setting_id": 1,
+      "filename": "awesome-slideshow-1.png"
+    },
+    {
+      "id": 2,
+      "setting_id": 1,
+      "filename": "awesome-slideshow-2.png"
+    },
+    {
+      "id": 3,
+      "setting_id": 1,
+      "filename": "awesome-slideshow-3.png"
+    }
+  ]
+}
+```
 
 ## Products
 

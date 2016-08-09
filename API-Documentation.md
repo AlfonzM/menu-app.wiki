@@ -1,5 +1,5 @@
 # Contents
-- [TL;DR](#tldr)
+- [Overview](#overview)
 - [Settings](#settings-1)
 - [Products](#products-1)
 - [Categories](#categories-1)
@@ -17,7 +17,9 @@
 
 3. All successful POST and PUT requests will return the newly created/edited object. i.e. POST /products will return a Product object
 
-## TL;DR
+## Overview
+
+### Base URL: http://mysite.com/api/v1/{route}
 
 ### Settings
 - GET /settings

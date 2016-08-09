@@ -59,7 +59,7 @@ __Sample response:__
 [
   {
     "id": 1,
-    "logo": "awesome-logo.png",
+    "logo": "http://localhost:8000/files/awesome-logo.png",
     "name": "Awesome",
     "greeting": {
       "en": "Hello, welcome to Awesome!",
@@ -74,17 +74,12 @@ __Sample response:__
       {
         "id": 1,
         "setting_id": 1,
-        "filename": "awesome-slideshow-1.png"
+        "filename": "http://localhost:8000/files/awesome-slideshow-1.png"
       },
       {
         "id": 2,
         "setting_id": 1,
-        "filename": "awesome-slideshow-2.png"
-      },
-      {
-        "id": 3,
-        "setting_id": 1,
-        "filename": "awesome-slideshow-3.png"
+        "filename": "http://localhost:8000/files/awesome-slideshow-2.png"
       }
     ]
   }
@@ -100,7 +95,7 @@ __Sample response:__
 ```json
 {
   "id": 1,
-  "logo": "awesome-logo.png",
+  "logo": "http://localhost:8000/files/awesome-logo.png",
   "name": "Awesome",
   "greeting": {
     "en": "Hello, welcome to Awesome!",
@@ -115,17 +110,12 @@ __Sample response:__
     {
       "id": 1,
       "setting_id": 1,
-      "filename": "awesome-slideshow-1.png"
+      "filename": "http://localhost:8000/files/awesome-slideshow-1.png"
     },
     {
       "id": 2,
       "setting_id": 1,
-      "filename": "awesome-slideshow-2.png"
-    },
-    {
-      "id": 3,
-      "setting_id": 1,
-      "filename": "awesome-slideshow-3.png"
+      "filename": "http://localhost:8000/files/awesome-slideshow-2.png"
     }
   ]
 }
@@ -153,115 +143,104 @@ Ex: /products?cat=2&name=chairs&sort=ranking&sort_type=asc
 __Sample response:__
 
 ```json
-{
-  "id": 1,
-  "category_id": 1,
-  "subcategory_id": 3,
-  "name": {
-    "en": "Ice cream",
-    "jp": "アイスクリーム",
-    "ch": "冰淇淋"
-  },
-  "description": {
-    "en": "Vanilla",
-    "jp": "バニラ",
-    "cn": "香草"
-  },
-  "pepper_description": {
-    "en": "Buy our Vanilla flavored ice cream its the best yey",
-    "jp": "私たちのバニラ味のアイスクリームにその最高のを買います",
-    "cn": "购买我们的香草味冰淇淋的最佳"
-  },
-  "featured": 0,
-  "discount": 0,
-  "ranking": 0,
-  "category": {
+[
+  {
     "id": 1,
-    "name": {
-      "en": "Food",
-      "jp": "フード",
-      "cn": "餐饮"
-    }
-  },
-  "subcategory": {
-    "id": 3,
     "category_id": 1,
-    "name": "Dessert"
-  },
-  "images": [
-    {
+    "subcategory_id": 3,
+    "name": {
+      "en": "Ice cream",
+      "jp": "アイスクリーム",
+      "ch": "冰淇淋"
+    },
+    "description": {
+      "en": "Vanilla",
+      "jp": "バニラ",
+      "cn": "香草"
+    },
+    "pepper_description": {
+      "en": "Buy our Vanilla flavored ice cream its the best yey",
+      "jp": "私たちのバニラ味のアイスクリームにその最高のを買います",
+      "cn": "购买我们的香草味冰淇淋的最佳"
+    },
+    "featured": 0,
+    "discount": null,
+    "ranking": null,
+    "category": {
       "id": 1,
-      "product_id": 1,
-      "filename": "icecream1.jpg"
+      "name": {
+        "en": "Food",
+        "jp": "フード",
+        "cn": "餐饮"
+      }
     },
-    {
-      "id": 2,
-      "product_id": 1,
-      "filename": "icecream2.jpg"
-    },
-    {
+    "subcategory": {
       "id": 3,
-      "product_id": 1,
-      "filename": "icecream3.jpg"
-    }
-  ],
-  "videos": []
-},
-{
-  "id": 2,
-  "category_id": 1,
-  "subcategory_id": 1,
-  "name": {
-    "en": "Bacon and egg",
-    "jp": "ベーコンと卵",
-    "cn": "培根和鸡蛋"
-  },
-  "description": {
-    "en": "Bacon and egg meal",
-    "jp": "ベーコンと卵の食事",
-    "cn": "培根和鸡蛋饭"
-  },
-  "pepper_description": {
-    "en": "With free unlimited coffee yey",
-    "jp": "無制限の無料のコーヒーYEYと",
-    "cn": "随着自由无限的咖啡"
-  },
-  "featured": 0,
-  "discount": 0,
-  "ranking": 0,
-  "category": {
-    "id": 1,
-    "name": {
-      "en": "Food",
-      "jp": "フード",
-      "cn": "餐饮"
-    }
-  },
-  "subcategory": {
-    "id": 1,
-    "category_id": 1,
-    "name": "Breakfast"
-  },
-  "images": [
-    {
-      "id": 4,
-      "product_id": 2,
-      "filename": "baconandeggs1.jpg"
+      "category_id": 1,
+      "name": {
+        "en": "Dessert",
+        "jp": "ディナー",
+        "cn": "晚餐"
+      }
     },
-    {
-      "id": 5,
-      "product_id": 2,
-      "filename": "baconandeggs2.jpg"
-    }
-  ],
-  "videos": [
-    {
+    "images": [
+      {
+        "id": 1,
+        "product_id": 1,
+        "filename": "http://morellisicecream.com/wp-content/uploads/2014/05/MIC-3scoops-banner.png"
+      }
+    ],
+    "videos": []
+  },
+  {
+    "id": 2,
+    "category_id": 1,
+    "subcategory_id": 1,
+    "name": {
+      "en": "Bacon and egg",
+      "jp": "ベーコンと卵",
+      "cn": "培根和鸡蛋"
+    },
+    "description": {
+      "en": "Bacon and egg meal",
+      "jp": "ベーコンと卵の食事",
+      "cn": "培根和鸡蛋饭"
+    },
+    "pepper_description": {
+      "en": "With free unlimited coffee yey",
+      "jp": "無制限の無料のコーヒーYEYと",
+      "cn": "随着自由无限的咖啡"
+    },
+    "featured": 0,
+    "discount": null,
+    "ranking": null,
+    "category": {
       "id": 1,
-      "product_id": 2,
-      "filename": "baconeggvideo.mp4"
-    }
-  ]
-}
+      "name": {
+        "en": "Food",
+        "jp": "フード",
+        "cn": "餐饮"
+      }
+    },
+    "subcategory": {
+      "id": 1,
+      "category_id": 1,
+      "name": {
+        "en": "Breakfast",
+        "jp": "朝ごはん",
+        "cn": "早餐"
+      }
+    },
+    "images": [
+      {
+        "id": 2,
+        "product_id": 2,
+        "filename": "http://www.lowcarbdietworks.com/members/recipes/wp-content/uploads/2011/01/bacon-eggs.jpg"
+      }
+    ],
+    "videos": []
+  },
+]
 ```
 
 ## Product
@@ -270,11 +249,13 @@ __Sample response:__
 
 Retrieve Product object by ID
 
+__Sample response:__
+
 ```json
 {
   "id": 5,
   "category_id": 1,
-  "subcategory_id": 3,
+  "subcategory_id": null,
   "name": {
     "en": "Brownie a-la Mode",
     "jp": "・ラ・モードをブラウニー",
@@ -291,8 +272,8 @@ Retrieve Product object by ID
     "cn": "自制软糖巧克力蛋糕与焦糖酱和香草冰淇淋"
   },
   "featured": 0,
-  "discount": 0,
-  "ranking": 0,
+  "discount": null,
+  "ranking": null,
   "category": {
     "id": 1,
     "name": {
@@ -301,12 +282,14 @@ Retrieve Product object by ID
       "cn": "餐饮"
     }
   },
-  "subcategory": {
-    "id": 3,
-    "category_id": 1,
-    "name": "Dessert"
-  },
-  "images": [],
+  "subcategory": null,
+  "images": [
+    {
+      "id": 5,
+      "product_id": 5,
+      "filename": "https://www.bigelowtea.com/getattachment/09250cf9-7f79-4da1-9a78-6c0a6c17ab26/Chocolate-Mint-Brownies-a-la-Mode"
+    }
+  ],
   "videos": []
 }
 ```

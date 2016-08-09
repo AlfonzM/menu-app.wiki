@@ -1,7 +1,7 @@
 # Contents
 - [TL;DR](#tldr)
 - [Settings](#settings-1)
-- [Products](#products)
+- [Products](#products-1)
 - [Categories](#categories-1)
 - [Subcategories](#category-subcategories)
 
